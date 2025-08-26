@@ -1,10 +1,10 @@
 
 
-## **Author**: Alankar Saxena (221010105, ECE)
+## **Author**: Alankar Saxena (221010205, ECE)
 
 # Movie Semantic Search Assignment
 
-**Author**: Alankar Saxena (221010105, ECE)
+**Author**: Alankar Saxena (221010205, ECE)
 
 This repository contains my solution for the semantic search on movie plots assignment using `SentenceTransformers` (model: `all-MiniLM-L6-v2`). It loads a small dataset, builds embeddings, and performs cosine-similarity based retrieval via `search_movies(query, top_n)`.
 
